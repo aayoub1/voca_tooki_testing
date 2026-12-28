@@ -23,6 +23,7 @@
     <type fullname="AppVersion" preserve="all" />
     <type fullname="ArenaChatAvoider" preserve="all" />
     <type fullname="ArenaChatController" preserve="all" />
+    <type fullname="ArenaRefusalPopup" preserve="all" />
     <type fullname="ArenaSpeechBubble" preserve="all" />
     <type fullname="ArenaStickerCatalog" preserve="all" />
     <type fullname="Assets.Activities.CrossWords.Scripts.ActivityManager" preserve="all" />
